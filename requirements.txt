@@ -1,0 +1,9 @@
+faster-whisper>=1.1
+imageio-ffmpeg>=0.5
+numpy>=2.0
+scipy>=1.13
+pillow>=10
+gdown>=5.2
+huggingface_hub>=0.24
+nvidia-cublas-cu12
+nvidia-cudnn-cu12==9.*

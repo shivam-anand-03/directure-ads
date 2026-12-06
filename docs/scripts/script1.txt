@@ -1,0 +1,32 @@
+EDIT SCRIPT WITH SOURCE TIMESTAMPS
+1. HOOK
+"People are really confused about how to go about hybrid filmmaking, how to go about AI video generation in the most optimal manner possible."
+PDF Page 8
+Timestamp: 00:15–00:23
+2. BODY
+"AI filmmaking is also a very complex task."
+PDF Page 1
+Timestamp: 00:31–00:35
+"It's not just about improving your prompts, but it's about improving that entire process, that entire pipeline, that entire workflow."
+PDF Page 1
+Timestamp: 00:31–00:42
+"What Directure really is doing is bridging the gap between engineers and creatives and helping them bring their script to reality."
+PDF Page 1
+Timestamp: 00:39–00:50
+"It's this managed workspace."
+PDF Page 1
+Timestamp: 00:46–00:50
+"Our team of engineers works hands-on with the director, the producer, the filmmakers or the crew involved."
+PDF Page 1
+Timestamp: 00:50–00:56
+"And we go shot by shot and figure out the best approach to deliver that shot."
+PDF Page 1
+Timestamp: 00:56–01:01
+"Whether it has to be traditionally shot, whether it has to be done in a hybrid manner."
+PDF Page 1
+Timestamp: 01:01–01:06
+3. ENDING
+"Directure is that one-stop place where each shot is planned and everybody's on the same page with respect to how it's going to be executed."
+PDF Page 1
+Timestamp: 01:10–01:19
+
